@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #d8d3d3;
+    font-family: Arial, sans-serif;
+    color: #4f4a4b;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 60px 25px;
+}
+
+.container {
+    background: #f7f5f5;
+    width: 100%;
+    max-width: 850px;
+    border: 2px solid #8f3b46;
+    border-left: 6px solid #7d2f3b;
+    border-radius: 12px;
+    padding: 45px 50px;
+    box-shadow:
+        0 0 20px rgba(80, 45, 50, 0.15),
+        0 8px 25px rgba(50, 35, 35, 0.2);
+}
+
+h1 {
+    text-align: left;
+    color: #7d2f3b;
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 8px 0;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #c9b5b8;
+    margin: 0 0 35px 0;
+}
+
+.info-row {
+    background: #e9e5e5;
+    border-left: 3px solid #8f3b46;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+.info-row:hover {
+    background: #e2dcdc;
+    border-left-color: #7d2f3b;
+    transform: translateX(4px);
+}
+
+strong {
+    color: #7d2f3b;
+}
+
+.inner-box {
+    background: #e1dddd;
+    border: 1px solid #a99c9e;
+    border-radius: 8px;
+    padding: 22px 28px;
+    margin: 25px 0;
+    box-shadow: inset 0 0 12px rgba(70, 50, 50, 0.08);
+}
+
+.inner-box {
+    background: #e1dddd;
+    border: 1px solid #a99c9e;
+    border-radius: 8px;
+    padding: 20px 28px;
+    margin: 25px 0;
+    box-shadow: inset 0 0 12px rgba(70, 50, 50, 0.08);
+}
+
+.inner-box > strong {
+    display: block;
+    color: #7d2f3b;
+    font-size: 18px;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+
+    border-bottom: 2px solid #b88d93;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+li {
+    background: #f7f5f5;
+    border: 1px solid #c9bfc0;
+    border-radius: 6px;
+    padding: 12px 15px;
+    color: #4f4a4b;
+}
+
+.info-row div {
+    margin-top: 5px;
+    color: #454343;
+}
